@@ -1,0 +1,8 @@
+# Archivos compilados y temporales de NetBeans
+build/
+dist/
+nbproject/private/
+
+# Archivos de sistema de Windows
+Thumbs.db
+Desktop.ini
